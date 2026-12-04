@@ -1,0 +1,740 @@
+<!doctype html><html><head>
+<!-- htmlaunch:enhanced:v2 -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2264%22%20height%3D%2264%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22hsl(23%2C72%25%2C58%25)%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22hsl(53%2C72%25%2C44%25)%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22url(%23g)%22%2F%3E%3Ctext%20x%3D%2232%22%20y%3D%2246%22%20text-anchor%3D%22middle%22%20font-family%3D%22ui-sans-serif%2Csystem-ui%2C-apple-system%2CSegoe%20UI%2Csans-serif%22%20font-size%3D%2238%22%20font-weight%3D%22800%22%20fill%3D%22%23ffffff%22%3EF%3C%2Ftext%3E%3C%2Fsvg%3E">
+<meta name="theme-color" content="#7b1417">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="For Shravani | deployed with HTMLaunch">
+<link rel="canonical" href="https://varunmulay-droid.github.io/for-shravani/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="For Shravani">
+<meta property="og:title" content="For Shravani">
+<meta property="og:description" content="For Shravani | deployed with HTMLaunch">
+<meta property="og:url" content="https://varunmulay-droid.github.io/for-shravani/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fvarunmulay-droid.github.io%2Ffor-shravani%2F?w=1200&h=630">
+<meta property="og:image:alt" content="For Shravani">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="For Shravani">
+<meta name="twitter:description" content="For Shravani | deployed with HTMLaunch">
+<meta name="twitter:image" content="https://s.wordpress.com/mshots/v1/https%3A%2F%2Fvarunmulay-droid.github.io%2Ffor-shravani%2F?w=1200&h=630">
+<meta name="twitter:image:alt" content="For Shravani">
+<meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>For Shravani</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Great+Vibes&display=swap">
+<style>
+/* Layout concept: one full-bleed WebGL garden; story text rises from the bottom third; intro and finale are quiet overlays. Single dusk-rose world by design. */
+:root {
+  --plum-deep: #170618;
+  --plum: #2d0e2b;
+  --wine: #6d1a45;
+  --rose: #f4a6bd;
+  --blush: #ffd9e2;
+  --gold: #f2c879;
+  --ivory: #fff6ee;
+  --font-script: 'Great Vibes', 'Snell Roundhand', 'Brush Script MT', cursive;
+  --font-serif: 'Cormorant Garamond', 'Palatino Linotype', Palatino, Georgia, serif;
+  color-scheme: dark;
+}
+html, body { height: 100%; }
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: var(--plum-deep);
+  background-image: radial-gradient(ellipse at 50% 38%, var(--wine) 0%, var(--plum) 42%, var(--plum-deep) 100%);
+  color: var(--ivory);
+  font-family: var(--font-serif);
+  -webkit-font-smoothing: antialiased;
+}
+#gl { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; cursor: grab; }
+#gl:active { cursor: grabbing; }
+.scrim { position: fixed; left: 0; right: 0; bottom: 0; height: 46%; pointer-events: none;
+  background: linear-gradient(to top, rgba(20, 5, 22, .82), rgba(20, 5, 22, 0)); }
+
+.ui {
+  position: fixed; inset: 0; pointer-events: none;
+  display: grid; grid-template-rows: auto 1fr auto;
+  padding-top: calc(env(safe-area-inset-top, 0px) + 14px);
+  padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 22px);
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+.hint { min-width: 0; font-size: .95rem; letter-spacing: .16em; text-transform: uppercase; color: var(--blush);
+  opacity: 0; transition: opacity 1s ease; text-shadow: 0 1px 12px rgba(20, 5, 22, .9); padding-top: .55rem; }
+.hint.on { opacity: .8; }
+.tools { display: flex; gap: 8px; flex-shrink: 0; }
+.icon-btn { pointer-events: auto; font: 600 .9rem/1 var(--font-serif); letter-spacing: .08em; color: var(--blush);
+  background: rgba(45, 14, 43, .55); border: 1px solid rgba(255, 217, 226, .35); border-radius: 999px; padding: .65em 1.1em; cursor: pointer;
+  backdrop-filter: blur(6px); }
+.icon-btn:hover { background: rgba(109, 26, 69, .7); }
+.icon-btn:focus-visible, .btn:focus-visible { outline: 3px solid var(--blush); outline-offset: 3px; }
+
+.cap { grid-row: 3; display: flex; flex-direction: column; align-items: center; gap: .5rem; text-align: center; min-height: 9rem; justify-content: flex-end; }
+.line { margin: 0; max-width: 21em; font-family: var(--font-serif); font-style: italic; font-weight: 500;
+  font-size: clamp(1.4rem, 3.8vw, 2.5rem); line-height: 1.25; color: var(--ivory); text-wrap: balance;
+  text-shadow: 0 2px 24px rgba(30, 4, 26, .95), 0 0 3px rgba(30, 4, 26, .7); animation: rise 1.8s cubic-bezier(.2, .7, .2, 1) both; }
+.script { margin: 0; font-family: var(--font-script); font-weight: 400; font-size: clamp(2.9rem, 11vw, 6.6rem); line-height: 1.05; color: var(--gold); text-wrap: balance;
+  text-shadow: 0 0 26px rgba(242, 200, 121, .55), 0 0 64px rgba(255, 120, 160, .4), 0 2px 12px rgba(30, 4, 26, .85); animation: rise 2s cubic-bezier(.2, .7, .2, 1) both; }
+.sign { margin: .2rem 0 0; font-size: clamp(.95rem, 2.4vw, 1.25rem); letter-spacing: .22em; text-transform: uppercase; color: var(--blush);
+  text-shadow: 0 2px 16px rgba(30, 4, 26, .95); animation: rise 1.8s ease both; }
+.actions { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: .9rem; animation: rise 1.2s ease both; }
+.leaving { animation: leave .5s ease both !important; }
+@keyframes rise { from { opacity: 0; transform: translateY(16px) scale(.98); filter: blur(10px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes leave { to { opacity: 0; transform: translateY(-8px); filter: blur(8px); } }
+
+.btn { pointer-events: auto; font: 600 1.05rem/1 var(--font-serif); letter-spacing: .08em; color: #3a0f26;
+  background: linear-gradient(135deg, #fbe1a0, #eda85f); border: 1px solid #fbe1a0; border-radius: 999px; padding: 1em 1.9em; cursor: pointer;
+  box-shadow: 0 8px 32px rgba(237, 168, 95, .38); transition: transform .2s ease, box-shadow .2s ease; }
+.btn:hover { transform: translateY(-2px) scale(1.03); box-shadow: 0 12px 38px rgba(237, 168, 95, .55); }
+.btn.ghost { background: rgba(45, 14, 43, .5); color: var(--blush); border-color: rgba(255, 217, 226, .55); box-shadow: none; }
+
+.intro { position: fixed; inset: 0; display: grid; place-items: center; text-align: center; z-index: 5;
+  padding: 24px max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  background: radial-gradient(ellipse at 50% 42%, rgba(23, 6, 24, .1), rgba(23, 6, 24, .8));
+  transition: opacity 1.1s ease; }
+.intro.gone { opacity: 0; pointer-events: none; }
+.intro-inner { display: flex; flex-direction: column; align-items: center; gap: .9rem; max-width: 30rem; }
+.eyebrow { margin: 0; font-size: .95rem; letter-spacing: .3em; text-transform: uppercase; color: var(--blush); }
+.intro h1 { margin: 0; font-family: var(--font-script); font-weight: 400; font-size: clamp(4rem, 17vw, 8.5rem); line-height: 1; color: var(--gold);
+  text-shadow: 0 0 30px rgba(242, 200, 121, .55), 0 0 70px rgba(255, 120, 160, .4); }
+.intro .note { margin: 0 0 .6rem; font-style: italic; font-size: 1.2rem; color: var(--ivory); text-shadow: 0 2px 16px rgba(30, 4, 26, .9); }
+
+@media (prefers-reduced-motion: reduce) {
+  .line, .script, .sign, .actions { animation-duration: .01s; }
+}
+</style>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="scrim"></div>
+<div class="ui">
+  <div class="top">
+    <div id="hint" class="hint"></div>
+  </div>
+  <div id="cap" class="cap" aria-live="polite"></div>
+</div>
+<div id="intro" class="intro">
+  <div class="intro-inner">
+    <p class="eyebrow">A surprise, made for you</p>
+    <h1>Shravani</h1>
+    <p class="note">Turn your sound on, then open it.</p>
+    <button id="open" class="btn" type="button">Open your surprise</button>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+(function () {
+'use strict';
+const $ = id => document.getElementById(id);
+const clamp01 = x => x < 0 ? 0 : x > 1 ? 1 : x;
+const clampR = (x, a, b) => Math.min(b, Math.max(a, x));
+const lerp = (a, b, t) => a + (b - a) * t;
+const ease = t => t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+const rnd = (a, b) => a + Math.random() * (b - a);
+const smooth = (a, b, x) => { const t = clamp01((x - a) / (b - a)); return t * t * (3 - 2 * t); };
+
+/* shared story state */
+const st = { T: 0, stage: 0, playing: false, heroPush: 0, heartPulse: 0, time: 0 };
+
+/* ================= 3D SCENE ================= */
+function buildScene() {
+  if (typeof THREE === 'undefined') return null;
+  const C = h => new THREE.Color(h).convertSRGBToLinear();
+  const canvas = $('gl');
+  let renderer = null;
+  try {
+    renderer = new THREE.WebGLRenderer({ canvas: canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+  } catch (e) { return null; }
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputEncoding = THREE.sRGBEncoding;
+  renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.toneMappingExposure = 1.05;
+  renderer.setClearColor(0x000000, 0);
+
+  const scene = new THREE.Scene();
+  scene.fog = new THREE.FogExp2(C(0x2a0c28), 0.042);
+  const camera = new THREE.PerspectiveCamera(45, 1, 0.1, 80);
+  let fitK = 1;
+
+  /* lights */
+  scene.add(new THREE.AmbientLight(C(0xffc9da), 0.75));
+  scene.add(new THREE.HemisphereLight(C(0xffd0e0), C(0x40122e), 0.4));
+  const key = new THREE.DirectionalLight(C(0xfff0e6), 1.15); key.position.set(3, 5, 5); scene.add(key);
+  const rim = new THREE.DirectionalLight(C(0xff6f9e), 0.9); rim.position.set(-4, 2, -4); scene.add(rim);
+  const warm = new THREE.PointLight(C(0xffb877), 1.4, 10); warm.position.set(0.5, 1.6, 2.2); scene.add(warm);
+
+  /* ---- geometry helpers ---- */
+  function petalGeo(w, h, curl, cup, sx, sy) {
+    const g = new THREE.PlaneGeometry(1, 1, sx || 8, sy || 10);
+    const p = g.attributes.position, n = p.count, cols = new Float32Array(n * 3);
+    for (let i = 0; i < n; i++) {
+      const u = p.getX(i) * 2, v = p.getY(i) + 0.5;
+      let f;
+      if (v < 0.6) f = 0.3 + 0.7 * Math.sin((v / 0.6) * Math.PI / 2);
+      else { const tt = (v - 0.6) / 0.4; f = Math.pow(Math.max(0, 1 - Math.pow(tt, 2.6)), 0.5); }
+      const x = u * w * 0.5 * f;
+      const y = v * h;
+      const z = -cup * u * u * w * 0.28 * f * (0.35 + 0.65 * v) + curl * Math.pow(v, 3) * h * 0.45 + Math.sin(u * 3.2 + v * 2.4) * 0.012 * w * v;
+      p.setXYZ(i, x, y, z);
+      const b = Math.min(1.15, 0.34 + 0.66 * Math.pow(v, 0.85) + 0.07 * Math.abs(u) * v);
+      cols[i * 3] = cols[i * 3 + 1] = cols[i * 3 + 2] = b;
+    }
+    g.setAttribute('color', new THREE.BufferAttribute(cols, 3));
+    g.computeVertexNormals();
+    return g;
+  }
+  function palette(inner, outer, count) {
+    const a = C(inner), b = C(outer), arr = [];
+    for (let j = 0; j < count; j++) {
+      const t = j / (count - 1), c = a.clone().lerp(b, Math.pow(t, 0.8));
+      arr.push(new THREE.MeshStandardMaterial({ vertexColors: true, color: c, emissive: c.clone().multiplyScalar(0.22), roughness: 0.5, metalness: 0.02, side: THREE.DoubleSide }));
+    }
+    return arr;
+  }
+  const specCache = {};
+  function roseSpec(count) {
+    if (specCache[count]) return specCache[count];
+    const arr = [];
+    for (let j = 0; j < count; j++) {
+      const t = j / (count - 1);
+      const w = lerp(0.46, 1.1, Math.pow(t, 0.9)), h = lerp(0.55, 1.2, t);
+      const r = lerp(0.03, 0.34, Math.pow(t, 1.1));
+      arr.push({ ry: j * 2.399963, r: r, t: t, tc: -Math.atan(r / h) * 0.95, to: lerp(0.02, 1.3, Math.pow(t, 1.3)),
+        geo: petalGeo(w, h, lerp(0.1, 0.9, t), lerp(0.95, 0.55, t)) });
+    }
+    return (specCache[count] = arr);
+  }
+  function makeRose(pal, count, openScale) {
+    const spec = roseSpec(count), g = new THREE.Group(), ms = [];
+    for (let j = 0; j < count; j++) {
+      const s = spec[j], piv = new THREE.Object3D();
+      piv.rotation.y = s.ry;
+      const m = new THREE.Mesh(s.geo, pal[j]);
+      m.position.z = s.r; m.rotation.x = s.tc;
+      piv.add(m); g.add(piv); ms.push(m);
+    }
+    g.userData = { ms: ms, spec: spec, open: openScale || 1, last: -1 };
+    return g;
+  }
+  function setBloom(g, b) {
+    const u = g.userData;
+    if (Math.abs(u.last - b) < 0.002) return;
+    u.last = b;
+    for (let j = 0; j < u.ms.length; j++) {
+      const s = u.spec[j], e = ease(clamp01(b * 1.7 - (1 - s.t) * 0.7));
+      u.ms[j].rotation.x = lerp(s.tc, s.to * u.open, e);
+    }
+  }
+  /* cherry blossom */
+  const cherryGeo = (function () {
+    const s = new THREE.Shape();
+    s.moveTo(0, 0); s.bezierCurveTo(0.45, 0.15, 0.5, 0.75, 0.12, 0.95); s.lineTo(0, 0.84); s.lineTo(-0.12, 0.95); s.bezierCurveTo(-0.5, 0.75, -0.45, 0.15, 0, 0);
+    const g = new THREE.ShapeGeometry(s, 10), p = g.attributes.position, cols = new Float32Array(p.count * 3);
+    for (let i = 0; i < p.count; i++) {
+      const v = clamp01(p.getY(i) / 0.95);
+      cols[i * 3] = lerp(0.95, 1, v); cols[i * 3 + 1] = lerp(0.3, 0.92, Math.pow(v, 0.8)); cols[i * 3 + 2] = lerp(0.45, 0.96, Math.pow(v, 0.8));
+    }
+    g.setAttribute('color', new THREE.BufferAttribute(cols, 3));
+    g.computeVertexNormals();
+    return g;
+  })();
+  const cherryMats = [C(0xffc6d6), C(0xfff0f4)].map(c => new THREE.MeshStandardMaterial({ vertexColors: true, color: c, emissive: C(0xff9ab8).multiplyScalar(0.12), roughness: 0.7, side: THREE.DoubleSide }));
+  const stamenMat = new THREE.MeshStandardMaterial({ color: C(0xf2c879), emissive: C(0xf2c879).multiplyScalar(0.6), roughness: 0.4 });
+  const stamenGeo = new THREE.SphereGeometry(0.07, 8, 8);
+  function makeCherry(mi) {
+    const g = new THREE.Group(), ms = [];
+    for (let k = 0; k < 5; k++) {
+      const piv = new THREE.Object3D(); piv.rotation.z = k * Math.PI * 2 / 5;
+      const m = new THREE.Mesh(cherryGeo, cherryMats[mi]); m.position.y = 0.04; piv.add(m); g.add(piv); ms.push(m);
+    }
+    g.add(new THREE.Mesh(stamenGeo, stamenMat));
+    g.userData = { ms: ms, last: -1 };
+    return g;
+  }
+  function setCherry(g, b) {
+    const u = g.userData;
+    if (Math.abs(u.last - b) < 0.002) return;
+    u.last = b;
+    const t = lerp(1.35, 0.32, ease(b));
+    for (let j = 0; j < 5; j++) u.ms[j].rotation.x = t;
+  }
+
+  /* ---- hero rose ---- */
+  const hero = new THREE.Group();
+  const heroRose = makeRose(palette(0x7a0a2a, 0xe0305f, 30), 30, 1);
+  hero.add(heroRose);
+  const stemMat = new THREE.MeshStandardMaterial({ color: C(0x2d6a3e), roughness: 0.7 });
+  const leafMat = new THREE.MeshStandardMaterial({ vertexColors: true, color: C(0x3b8a52), emissive: C(0x1f5a31).multiplyScalar(0.2), roughness: 0.6, side: THREE.DoubleSide });
+  const leafGeo = petalGeo(0.7, 1.3, 0.2, 0.2, 6, 8);
+  const stemCurve = new THREE.CatmullRomCurve3([new THREE.Vector3(0, -0.05, 0), new THREE.Vector3(0.05, -1, 0.05), new THREE.Vector3(-0.06, -2.2, 0), new THREE.Vector3(0.1, -3.6, 0)]);
+  hero.add(new THREE.Mesh(new THREE.TubeGeometry(stemCurve, 24, 0.045, 8), stemMat));
+  [[0.05, -1.2, 0, -1.15, 0.5], [-0.02, -2.1, 0, -1.0, 0.5]].forEach((l, i) => {
+    const holder = new THREE.Group(); holder.position.set(l[0], l[1], l[2]); if (i) holder.rotation.y = Math.PI;
+    const m = new THREE.Mesh(leafGeo, leafMat); m.rotation.set(0, l[4], l[3]); holder.add(m); hero.add(holder);
+  });
+  hero.position.set(0, 0.9, 0);
+  scene.add(hero);
+
+  /* ---- garden ---- */
+  const garden = new THREE.Group(); scene.add(garden);
+  const pals = {
+    red: palette(0x6e0a26, 0xc9163f, 15), pink: palette(0xc03a68, 0xff8fb0, 15),
+    ivory: palette(0xe9c9b8, 0xfff3ea, 15), peony: palette(0xe56f98, 0xffc4d6, 15)
+  };
+  const flowers = [];
+  function addFlower(kind) {
+    const a = Math.random() * Math.PI * 2, rx = 3.0 + Math.random() * 3.8, ry = 1.5 + Math.random() * 2.6;
+    let x = Math.cos(a) * rx, y = Math.sin(a) * ry - 0.2, z = -Math.random() * 7.5 + 0.8;
+    if (Math.abs(x) < 1.9 && Math.abs(y) < 2.2 && z > -4) x *= 1.8;
+    const holder = new THREE.Group(), inner = kind === 'cherry' ? makeCherry(Math.random() < 0.5 ? 0 : 1) : makeRose(pals[kind], 15, kind === 'peony' ? 1.25 : 1);
+    let s;
+    if (kind === 'cherry') { s = rnd(0.6, 1.1); holder.rotation.set(rnd(-0.6, 0.6), rnd(-0.8, 0.8), rnd(0, 6.28)); }
+    else { s = kind === 'peony' ? rnd(0.5, 0.8) : rnd(0.4, 0.75); holder.rotation.set(rnd(0.45, 1.0), 0, rnd(-0.5, 0.5)); inner.rotation.y = rnd(0, 6.28); }
+    holder.add(inner); holder.position.set(x, y, z); holder.visible = false;
+    garden.add(holder);
+    flowers.push({ holder: holder, inner: inner, cherry: kind === 'cherry', s: s, t0: 6.2 + Math.hypot(x, y) * 0.45 + Math.random() + (-z) * 0.6, dur: 3.2, ph: Math.random() * 6.28, rz: holder.rotation.z });
+  }
+  ['red', 'red', 'red', 'red', 'pink', 'pink', 'pink', 'ivory', 'ivory', 'ivory', 'peony', 'peony', 'peony', 'peony', 'peony', 'peony'].forEach(addFlower);
+  for (let i = 0; i < 34; i++) addFlower('cherry');
+
+  /* vines */
+  const vines = [];
+  [[-5.2, -3.6, -3, 1], [5.2, -3.7, -3.5, -1], [-4.2, -3.4, -5, 1], [4.4, -3.5, -5.5, -1], [-6.3, -3.2, -2, 1], [6.2, -3.3, -2.5, -1]].forEach((v, i) => {
+    const grp = new THREE.Group(), pts = [];
+    for (let k = 0; k < 7; k++) pts.push(new THREE.Vector3(v[3] * (-k * 0.18) + Math.sin(k * 1.3 + v[0]) * 0.5, k * 1.05, Math.sin(k) * 0.3));
+    const curve = new THREE.CatmullRomCurve3(pts);
+    grp.add(new THREE.Mesh(new THREE.TubeGeometry(curve, 40, 0.03, 6), stemMat));
+    for (let k = 0; k < 9; k++) {
+      const leaf = new THREE.Mesh(leafGeo, leafMat); leaf.position.copy(curve.getPoint((k + 1) / 10));
+      leaf.rotation.set(rnd(-0.5, 0.5), rnd(0, 6.28), (k % 2 ? 1 : -1) * rnd(0.7, 1.3)); leaf.scale.setScalar(rnd(0.3, 0.5)); grp.add(leaf);
+    }
+    grp.position.set(v[0], v[1], v[2]); grp.scale.setScalar(0.001); grp.visible = false; scene.add(grp);
+    vines.push({ grp: grp, t0: 7 + i * 0.8 });
+  });
+
+  /* ---- textures, sparkles, glow, rays ---- */
+  function radialTex(stops) {
+    const c = document.createElement('canvas'); c.width = c.height = 64;
+    const x = c.getContext('2d'), g = x.createRadialGradient(32, 32, 0, 32, 32, 32);
+    stops.forEach(s => g.addColorStop(s[0], s[1]));
+    x.fillStyle = g; x.fillRect(0, 0, 64, 64);
+    return new THREE.CanvasTexture(c);
+  }
+  const dotTex = radialTex([[0, 'rgba(255,255,255,1)'], [0.25, 'rgba(255,255,255,.7)'], [1, 'rgba(255,255,255,0)']]);
+  const bokehTex = radialTex([[0, 'rgba(255,255,255,.7)'], [0.8, 'rgba(255,255,255,.55)'], [0.92, 'rgba(255,255,255,.85)'], [1, 'rgba(255,255,255,0)']]);
+  function makePoints(n, size, color, opacity, tex, xr, yr, z0, z1) {
+    const g = new THREE.BufferGeometry(), pos = new Float32Array(n * 3), vel = new Float32Array(n);
+    for (let i = 0; i < n; i++) { pos[i * 3] = rnd(-xr, xr); pos[i * 3 + 1] = rnd(-yr, yr); pos[i * 3 + 2] = rnd(z0, z1); vel[i] = rnd(0.05, 0.22); }
+    g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
+    const m = new THREE.PointsMaterial({ map: tex, size: size, color: color, transparent: true, opacity: opacity, blending: THREE.AdditiveBlending, depthWrite: false, sizeAttenuation: true, fog: false });
+    const p = new THREE.Points(g, m); p.frustumCulled = false; scene.add(p);
+    return { p: p, pos: pos, vel: vel, n: n, yr: yr, m: m, base: opacity };
+  }
+  const sparkA = makePoints(130, 0.1, C(0xffd98a), 0.95, dotTex, 8, 5.5, -8, 4);
+  const sparkB = makePoints(130, 0.075, C(0xffe9c0), 0.95, dotTex, 8, 5.5, -8, 4);
+  const bokeh = makePoints(36, 1.5, C(0xff7fa8), 0.1, bokehTex, 9, 5, -11, -4);
+  const glow = new THREE.Sprite(new THREE.SpriteMaterial({ map: radialTex([[0, 'rgba(255,170,200,1)'], [0.4, 'rgba(255,110,160,.4)'], [1, 'rgba(255,90,140,0)']]), blending: THREE.AdditiveBlending, transparent: true, depthWrite: false, opacity: 0.3, fog: false }));
+  glow.position.set(0, 0.6, -3); glow.scale.set(11, 11, 1); scene.add(glow);
+  const rayTex = (function () {
+    const c = document.createElement('canvas'); c.width = 16; c.height = 128;
+    const x = c.getContext('2d'), g = x.createLinearGradient(0, 0, 0, 128);
+    g.addColorStop(0, 'rgba(255,255,255,.9)'); g.addColorStop(1, 'rgba(255,255,255,0)');
+    x.fillStyle = g; x.fillRect(0, 0, 16, 128);
+    return new THREE.CanvasTexture(c);
+  })();
+  const rays = new THREE.Group(); rays.position.set(0, 5.5, -9); scene.add(rays);
+  for (let i = 0; i < 6; i++) {
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(rnd(0.8, 1.8), 18), new THREE.MeshBasicMaterial({ map: rayTex, color: C(0xffc8a0), transparent: true, opacity: 0.11, blending: THREE.AdditiveBlending, depthWrite: false, fog: false, side: THREE.DoubleSide }));
+    m.geometry.translate(0, -9, 0); m.rotation.z = (i - 2.5) * 0.18; m.position.x = (i - 2.5) * 1.4; rays.add(m);
+  }
+
+  /* ---- petals: rain, bursts, heart ---- */
+  const petalMat = new THREE.MeshStandardMaterial({ vertexColors: true, color: 0xffffff, emissive: C(0x3a0a20), roughness: 0.55, side: THREE.DoubleSide });
+  const palCols = [C(0xff6b95), C(0xff9db5), C(0xffd1dc), C(0xe0245e), C(0xfff1e8), C(0xf2c879)];
+  const D = new THREE.Object3D();
+  function smallPetal(w, h) { const g = petalGeo(w, h, 0.6, 0.7, 6, 6); g.translate(0, -h / 2, 0); return g; }
+
+  const RN = 190, rain = new THREE.InstancedMesh(smallPetal(0.2, 0.3), petalMat, RN); rain.frustumCulled = false;
+  const rs = [];
+  for (let i = 0; i < RN; i++) {
+    rs.push({ x: rnd(-8, 8), y: rnd(-5, 7), z: rnd(-8, 4), vy: rnd(0.25, 0.7), ph: rnd(0, 6.28), sw: rnd(0.2, 0.6), rx: rnd(0, 6.28), ry: rnd(0, 6.28), sp: rnd(0.6, 1.8), s: rnd(0.7, 1.4) });
+    rain.setColorAt(i, palCols[Math.floor(Math.random() * 5)]);
+  }
+  scene.add(rain);
+  let rainCur = 0.3;
+
+  const BN = 260, burst = new THREE.InstancedMesh(smallPetal(0.24, 0.34), petalMat, BN); burst.frustumCulled = false;
+  const bp = new Float32Array(BN * 3), bv = new Float32Array(BN * 3), bl = new Float32Array(BN), br = new Float32Array(BN * 3), bs = new Float32Array(BN);
+  for (let i = 0; i < BN; i++) burst.setColorAt(i, palCols[0]);
+  scene.add(burst);
+  let bi = 0;
+  function spawn(x, y, z, n, speed) {
+    for (let k = 0; k < n; k++) {
+      const i = bi; bi = (bi + 1) % BN;
+      const a = rnd(0, 6.28), e = rnd(-0.3, 1.0), sp = speed * rnd(0.4, 1);
+      bp[i * 3] = x; bp[i * 3 + 1] = y; bp[i * 3 + 2] = z;
+      bv[i * 3] = Math.cos(a) * Math.cos(e) * sp; bv[i * 3 + 1] = Math.sin(e) * sp + speed * 0.3; bv[i * 3 + 2] = Math.sin(a) * Math.cos(e) * sp;
+      bl[i] = rnd(1.8, 3.2); bs[i] = rnd(0.7, 1.3);
+      br[i * 3] = rnd(0, 6.28); br[i * 3 + 1] = rnd(0, 6.28); br[i * 3 + 2] = rnd(0, 6.28);
+      burst.setColorAt(i, palCols[Math.floor(Math.random() * 6)]);
+    }
+    burst.instanceColor.needsUpdate = true;
+  }
+
+  /* petal heart */
+  const HN = 420, heartGroup = new THREE.Group(); heartGroup.position.set(0, 0.5, -0.5); heartGroup.visible = false; scene.add(heartGroup);
+  const hg = petalGeo(0.36, 0.46, 0.3, 0.7, 6, 8); hg.translate(0, -0.23, 0);
+  const hm = new THREE.InstancedMesh(hg, petalMat, HN); hm.frustumCulled = false; heartGroup.add(hm);
+  const tgt = new Float32Array(HN * 3), src = new Float32Array(HN * 3), hd = new Float32Array(HN), q0 = [], q1 = [];
+  const heartCols = [[0.35, C(0xd81b4f)], [0.6, C(0xff5b8c)], [0.8, C(0xff9db5)], [0.92, C(0xffd1dc)], [1, C(0xf5c97a)]];
+  for (let i = 0; i < HN; i++) {
+    const th = Math.random() * Math.PI * 2, k = Math.sqrt(Math.random()) * 0.985;
+    const hx = 16 * Math.pow(Math.sin(th), 3), hy = 13 * Math.cos(th) - 5 * Math.cos(2 * th) - 2 * Math.cos(3 * th) - Math.cos(4 * th);
+    const S = 0.125, x = hx * k * S, y = (hy + 2.5) * k * S;
+    const z = (Math.random() < 0.5 ? -1 : 1) * 1.05 * Math.sqrt(Math.max(0, 1 - k * k)) * (0.85 + Math.random() * 0.3);
+    tgt[i * 3] = x; tgt[i * 3 + 1] = y; tgt[i * 3 + 2] = z;
+    const dir = new THREE.Vector3(rnd(-1, 1), rnd(-0.6, 1), rnd(-1, 1)).normalize().multiplyScalar(rnd(6, 12));
+    src[i * 3] = dir.x; src[i * 3 + 1] = dir.y; src[i * 3 + 2] = dir.z;
+    hd[i] = Math.random();
+    const nrm = new THREE.Vector3(x * 0.5, y * 0.5, z * 1.6).normalize();
+    D.position.set(x, y, z); D.lookAt(x + nrm.x, y + nrm.y, z + nrm.z); D.rotateZ(rnd(0, 6.28)); D.rotateX(rnd(-0.35, 0.35));
+    q1.push(D.quaternion.clone());
+    q0.push(new THREE.Quaternion().setFromEuler(new THREE.Euler(rnd(0, 6.28), rnd(0, 6.28), rnd(0, 6.28))));
+    const r = Math.random(); let c = heartCols[4][1];
+    for (let j = 0; j < heartCols.length; j++) if (r < heartCols[j][0]) { c = heartCols[j][1]; break; }
+    hm.setColorAt(i, c.clone().multiplyScalar(rnd(0.85, 1.1)));
+  }
+  let heartDone = false;
+  function updHeart(a) {
+    for (let i = 0; i < HN; i++) {
+      const p = ease(clamp01((a - hd[i] * 0.5) / 0.5));
+      const ox = (src[i * 3] - tgt[i * 3]) * (1 - p), oy = (src[i * 3 + 1] - tgt[i * 3 + 1]) * (1 - p), oz = (src[i * 3 + 2] - tgt[i * 3 + 2]) * (1 - p);
+      const ang = (1 - p) * 2.6, cs = Math.cos(ang), sn = Math.sin(ang);
+      D.position.set(tgt[i * 3] + ox * cs + oz * sn, tgt[i * 3 + 1] + oy, tgt[i * 3 + 2] - ox * sn + oz * cs);
+      D.quaternion.copy(q0[i]).slerp(q1[i], p);
+      D.scale.setScalar(lerp(0.5, 1, p));
+      D.updateMatrix(); hm.setMatrixAt(i, D.matrix);
+    }
+    hm.instanceMatrix.needsUpdate = true;
+  }
+  /* orbiting ring of petals */
+  const RGN = 90, ringGroup = new THREE.Group(); ringGroup.position.copy(heartGroup.position); ringGroup.visible = false; scene.add(ringGroup);
+  const ring = new THREE.InstancedMesh(smallPetal(0.2, 0.28), petalMat, RGN); ring.frustumCulled = false; ringGroup.add(ring);
+  for (let i = 0; i < RGN; i++) ring.setColorAt(i, palCols[i % 6]);
+
+  /* ---- camera ---- */
+  const camCur = new THREE.Vector3(0, 0.95, 5.4), lookCur = new THREE.Vector3(0, 0.55, 0), camP = new THREE.Vector3(), camL = new THREE.Vector3();
+  const sph = new THREE.Spherical(), offs = new THREE.Vector3();
+  let yaw = 0, pitch = 0, px = 0, py = 0, pxS = 0, pyS = 0;
+  function camTarget() {
+    const T = st.T, s = st.stage;
+    if (!st.playing || s === 0) { camP.set(0, 0.95, 5.4); camL.set(0, 0.55, 0); }
+    else if (s === 1) { const p = clamp01((T - 6) / 8); camP.set(Math.sin(p * 2.2) * 1.1, 0.8 - 0.25 * p, 5.2 - 2.6 * p); camL.set(0, 0.5, -6); }
+    else if (s === 2) { const q = clamp01((T - 14) / 11); camP.set(-1.0 + q * 2.0, 0.5 + Math.sin(q * 3) * 0.2, 3.4); camL.set(0.1, 0.3, -3.5); }
+    else if (s === 3) { camP.set(0, 0.45, 5.6); camL.set(0, 0.4, -0.5); }
+    else if (s === 4) { camP.set(Math.sin(st.time * 0.3) * 0.5, 0.9, 8.6); camL.set(0, 0.2, -2); }
+    else { camP.set(0, 0.7, 7.6); camL.set(0, 0.3, -1.5); }
+    camP.z = camL.z + (camP.z - camL.z) * fitK;
+  }
+
+  function resize() {
+    const w = window.innerWidth, h = window.innerHeight;
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h; camera.updateProjectionMatrix();
+    fitK = 1 + Math.max(0, 1.2 - w / h) * 1.1;
+  }
+  resize();
+  window.addEventListener('resize', resize);
+
+  /* input: drag to look around, tap for petals */
+  const ray = new THREE.Raycaster(), plane = new THREE.Plane(new THREE.Vector3(0, 0, 1), 0), hit = new THREE.Vector3();
+  let drag = null;
+  canvas.addEventListener('pointerdown', e => { drag = { x: e.clientX, y: e.clientY, moved: false }; try { canvas.setPointerCapture(e.pointerId); } catch (_) {} });
+  canvas.addEventListener('pointermove', e => {
+    px = (e.clientX / window.innerWidth) * 2 - 1; py = (e.clientY / window.innerHeight) * 2 - 1;
+    if (!drag) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
+    if (Math.abs(dx) + Math.abs(dy) > 6) drag.moved = true;
+    if (drag.moved) { yaw = clampR(yaw - dx * 0.005, -1.0, 1.0); pitch = clampR(pitch + dy * 0.003, -0.35, 0.35); drag.x = e.clientX; drag.y = e.clientY; }
+  });
+  function endDrag(e) {
+    if (drag && !drag.moved) {
+      ray.setFromCamera(new THREE.Vector2((e.clientX / window.innerWidth) * 2 - 1, -(e.clientY / window.innerHeight) * 2 + 1), camera);
+      if (ray.ray.intersectPlane(plane, hit)) spawn(hit.x, hit.y, hit.z, 16, 2.4);
+      if (st.playing && st.stage === 0) st.heroPush = Math.min(1, st.heroPush + 0.2);
+    }
+    drag = null;
+  }
+  canvas.addEventListener('pointerup', endDrag);
+  canvas.addEventListener('pointercancel', () => { drag = null; });
+
+  let heroBloom = 0;
+  function update(dt) {
+    const T = st.T, time = st.time, stage = st.stage;
+    /* hero rose */
+    const base = st.playing ? ease(clamp01((T - 1.2) / 5)) : 0;
+    const target = Math.max(base, st.heroPush, stage >= 1 ? 1 : 0);
+    heroBloom += (target - heroBloom) * (1 - Math.exp(-dt * 2.5));
+    setBloom(heroRose, heroBloom);
+    heroRose.rotation.y = time * 0.35;
+    hero.position.y = 0.9 + Math.sin(time * 0.9) * 0.04; hero.rotation.z = Math.sin(time * 0.5) * 0.04;
+    const out = stage >= 3 ? ease(smooth(25, 26.8, T)) : 0;
+    hero.scale.setScalar(Math.max(0.0001, 1 - out)); hero.visible = out < 0.99;
+
+    /* garden */
+    for (let i = 0; i < flowers.length; i++) {
+      const f = flowers[i], b = ease(clamp01((T - f.t0) / f.dur));
+      const on = st.playing && b > 0.001;
+      if (f.holder.visible !== on) f.holder.visible = on;
+      if (!on) continue;
+      f.holder.scale.setScalar(f.s * (0.3 + 0.7 * b));
+      if (f.cherry) setCherry(f.inner, b); else { setBloom(f.inner, b); f.inner.rotation.y += dt * 0.12; }
+      f.holder.rotation.z = f.rz + Math.sin(time * 0.6 + f.ph) * 0.05;
+    }
+    for (let i = 0; i < vines.length; i++) {
+      const v = vines[i], g = ease(clamp01((T - v.t0) / 4)), on = st.playing && g > 0.001;
+      v.grp.visible = on; if (on) v.grp.scale.setScalar(g);
+    }
+
+    /* sparkles, glow, rays */
+    [sparkA, sparkB, bokeh].forEach(s => {
+      for (let i = 0; i < s.n; i++) {
+        s.pos[i * 3 + 1] += s.vel[i] * dt; s.pos[i * 3] += Math.sin(time * 0.6 + i) * 0.002;
+        if (s.pos[i * 3 + 1] > s.yr) s.pos[i * 3 + 1] = -s.yr;
+      }
+      s.p.geometry.attributes.position.needsUpdate = true;
+    });
+    sparkA.m.opacity = 0.35 + 0.6 * (0.5 + 0.5 * Math.sin(time * 2.2));
+    sparkB.m.opacity = 0.35 + 0.6 * (0.5 + 0.5 * Math.sin(time * 2.2 + Math.PI));
+    const heartA = clamp01((T - 25) / 7);
+    st.heartPulse = Math.max(0, st.heartPulse - dt * 0.5);
+    glow.material.opacity = 0.22 + 0.2 * Math.max(0, stage - 2 > 0 ? 1 : 0) + 0.1 * Math.sin(time * 1.6) + st.heartPulse * 0.4;
+    glow.position.set(0, stage >= 3 ? 0.5 : 0.6, stage >= 3 ? -2 : -3);
+    rays.rotation.z = Math.sin(time * 0.15) * 0.08;
+    warm.position.set(Math.sin(time * 0.6) * 1.2, 1.6, 2.2 + Math.cos(time * 0.6) * 0.5);
+    warm.intensity = 1.3 + st.heartPulse * 1.2;
+
+    /* heart */
+    const showHeart = st.playing && T >= 25;
+    heartGroup.visible = showHeart; ringGroup.visible = showHeart && heartA > 0.55;
+    if (showHeart) {
+      if (heartA < 1) { updHeart(heartA); heartDone = false; }
+      else if (!heartDone) { updHeart(1); heartDone = true; }
+      const beat = Math.pow(Math.max(0, Math.sin(time * 2.4)), 8) * 0.07 + Math.pow(Math.max(0, Math.sin(time * 2.4 - 0.7)), 8) * 0.04;
+      heartGroup.scale.setScalar(1 + beat + st.heartPulse * 0.12);
+      heartGroup.rotation.y = Math.sin(time * 0.5) * 0.5;
+    }
+    if (ringGroup.visible) {
+      const vis = smooth(0.55, 1, heartA);
+      for (let i = 0; i < RGN; i++) {
+        const th = (i / RGN) * Math.PI * 2 + time * 0.55, R = 3.05 + 0.3 * Math.sin(time * 0.7 + i);
+        D.position.set(Math.cos(th) * R, Math.sin(time * 0.8 + i * 1.7) * 0.4 + 0.1 + Math.sin(th) * 0.5, Math.sin(th) * R * 0.55);
+        D.rotation.set(time * 0.7 + i, time * 0.5 + i * 1.3, i);
+        D.scale.setScalar(vis); D.updateMatrix(); ring.setMatrixAt(i, D.matrix);
+      }
+      ring.instanceMatrix.needsUpdate = true;
+    }
+
+    /* rain */
+    const rainT = stage === 0 ? 0.3 : stage === 1 ? 0.5 : stage === 2 ? 0.6 : stage === 3 ? 0.35 : 1;
+    rainCur += (rainT - rainCur) * (1 - Math.exp(-dt * 0.8));
+    const rc = Math.floor(rainCur * RN); rain.count = rc;
+    for (let i = 0; i < rc; i++) {
+      const r = rs[i];
+      r.y -= r.vy * dt; r.x += Math.sin(time * r.sw * 3 + r.ph) * 0.35 * dt; r.rx += r.sp * dt; r.ry += r.sp * 0.7 * dt;
+      if (r.y < -5.5) { r.y = 7; r.x = rnd(-8, 8); r.z = rnd(-8, 4); }
+      D.position.set(r.x, r.y, r.z); D.rotation.set(r.rx, r.ry, r.ph); D.scale.setScalar(r.s); D.updateMatrix(); rain.setMatrixAt(i, D.matrix);
+    }
+    rain.instanceMatrix.needsUpdate = true;
+
+    /* bursts */
+    for (let i = 0; i < BN; i++) {
+      if (bl[i] > 0) {
+        bl[i] -= dt; bv[i * 3 + 1] -= 2.2 * dt;
+        const dm = Math.exp(-dt * 0.7); bv[i * 3] *= dm; bv[i * 3 + 1] *= dm; bv[i * 3 + 2] *= dm;
+        bp[i * 3] += bv[i * 3] * dt; bp[i * 3 + 1] += bv[i * 3 + 1] * dt; bp[i * 3 + 2] += bv[i * 3 + 2] * dt;
+        br[i * 3] += (3 + (i % 5)) * dt; br[i * 3 + 1] += (2 + (i % 3)) * dt;
+        D.position.set(bp[i * 3], bp[i * 3 + 1], bp[i * 3 + 2]); D.rotation.set(br[i * 3], br[i * 3 + 1], br[i * 3 + 2]);
+        D.scale.setScalar(bs[i] * Math.min(1, bl[i] * 2));
+      } else { D.position.set(0, -50, 0); D.scale.setScalar(0.0001); }
+      D.updateMatrix(); burst.setMatrixAt(i, D.matrix);
+    }
+    burst.instanceMatrix.needsUpdate = true;
+
+    /* camera */
+    camTarget();
+    const k = 1 - Math.exp(-dt * 1.4);
+    camCur.lerp(camP, k); lookCur.lerp(camL, k);
+    if (!drag) { const dec = Math.exp(-dt * 0.5); yaw *= dec; pitch *= dec; }
+    pxS += (px - pxS) * 0.05; pyS += (py - pyS) * 0.05;
+    offs.copy(camCur).sub(lookCur); sph.setFromVector3(offs);
+    sph.theta += yaw; sph.phi = clampR(sph.phi - pitch, 0.9, 2.1); offs.setFromSpherical(sph);
+    camera.position.copy(lookCur).add(offs);
+    camera.position.x += pxS * 0.25; camera.position.y -= pyS * 0.15;
+    camera.lookAt(lookCur);
+    renderer.render(scene, camera);
+  }
+
+  return {
+    update: update,
+    celebrate: function () {
+      st.heartPulse = 1;
+      spawn(0, 0.5, 0, 140, 5.5);
+      spawn(rnd(-2, 2), rnd(-1, 2), rnd(-1, 1), 60, 4);
+    },
+    reset: function () { heartDone = false; bl.fill(0); st.heartPulse = 0; }
+  };
+}
+
+/* ================= STORY / UI ================= */
+const S = buildScene();
+const cap = $('cap'), hintEl = $('hint');
+let capTimers = [], celebTimers = [];
+
+function setHint(t) { if (t) { hintEl.textContent = t; hintEl.classList.add('on'); } else hintEl.classList.remove('on'); }
+function mkBtn(label, cls, fn) {
+  const b = document.createElement('button'); b.type = 'button'; b.className = 'btn' + (cls ? ' ' + cls : ''); b.textContent = label; b.addEventListener('click', fn); return b;
+}
+function say(items, actions) {
+  capTimers.forEach(clearTimeout); capTimers = [];
+  const old = Array.prototype.slice.call(cap.children);
+  const build = function () {
+    cap.innerHTML = '';
+    items.forEach(function (it) {
+      const el = document.createElement('p'); el.className = it.cls; el.textContent = it.text; el.style.animationDelay = (it.delay || 0) + 's'; cap.appendChild(el);
+    });
+    if (actions) capTimers.push(setTimeout(function () {
+      const box = document.createElement('div'); box.className = 'actions'; actions.build(box); cap.appendChild(box);
+    }, actions.delay));
+  };
+  if (old.length) { old.forEach(function (el) { el.classList.add('leaving'); }); capTimers.push(setTimeout(build, 520)); } else build();
+}
+
+let dodges = 0, noBtn = null;
+function moveNo() {
+  const r = noBtn.getBoundingClientRect(), vw = window.innerWidth, vh = window.innerHeight;
+  noBtn.style.position = 'fixed'; noBtn.style.zIndex = '6';
+  noBtn.style.left = rnd(16, Math.max(17, vw - r.width - 16)) + 'px';
+  noBtn.style.top = rnd(vh * 0.25, Math.max(vh * 0.25 + 1, vh - r.height - 24)) + 'px';
+}
+function stepNo() {
+  if (dodges >= 3) { yes(); return; }
+  dodges++;
+  if (dodges === 3) {
+    noBtn.textContent = 'Okay… yes!'; noBtn.className = 'btn';
+    noBtn.style.position = ''; noBtn.style.left = ''; noBtn.style.top = ''; noBtn.style.zIndex = '';
+  } else moveNo();
+}
+function yes() {
+  if (st.stage === 5) return;
+  st.stage = 5; setHint('');
+  say([
+    { cls: 'line', text: 'Then it’s settled, Shravani.', delay: 0.2 },
+    { cls: 'script', text: 'I love you, forever.', delay: 1.6 },
+    { cls: 'sign', text: '— Varun', delay: 3 }
+  ], { delay: 6000, build: function (box) { box.appendChild(mkBtn('Watch again', 'ghost', replay)); } });
+  if (S) {
+    S.celebrate();
+    let n = 0;
+    (function again() { if (n++ < 5) celebTimers.push(setTimeout(function () { S.celebrate(); again(); }, 1300)); })();
+  }
+}
+function askStage() {
+  st.stage = 4; setHint('');
+  say([
+    { cls: 'script', text: 'Will you be mine, forever?', delay: 0.3 },
+    { cls: 'sign', text: '— Forever yours, Varun', delay: 1.8 }
+  ], { delay: 3000, build: function (box) {
+    dodges = 0;
+    box.appendChild(mkBtn('Yes, forever', '', yes));
+    noBtn = mkBtn('Let me think…', 'ghost', stepNo);
+    noBtn.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse' && dodges < 3) stepNo(); });
+    box.appendChild(noBtn);
+  } });
+}
+
+const events = [
+  { t: 0, f: function () { st.stage = 0; say([{ cls: 'line', text: 'Some stories begin quietly…', delay: 0.3 }]); } },
+  { t: 2.8, f: function () { if (st.stage === 0) setHint('Tap to help the rose bloom'); } },
+  { t: 6, f: function () { st.stage = 1; setHint(''); say([{ cls: 'line', text: 'Then you walked in,', delay: 0.2 }, { cls: 'script', text: 'Shravani', delay: 1.6 }]); } },
+  { t: 14, f: function () { st.stage = 2; setHint('Drag to look around'); say([{ cls: 'line', text: 'You turned my ordinary days into spring.' }]); } },
+  { t: 19.5, f: function () { say([{ cls: 'line', text: 'Every moment with you feels like a garden in bloom.' }]); } },
+  { t: 23.5, f: function () { setHint(''); } },
+  { t: 25, f: function () { st.stage = 3; say([]); } },
+  { t: 27.4, f: function () { say([{ cls: 'script', text: 'I love you, Shravani.' }]); } },
+  { t: 34, f: askStage }
+];
+let nextEvent = 0;
+function fireEvents() { while (nextEvent < events.length && events[nextEvent].t <= st.T) events[nextEvent++].f(); }
+
+function replay() {
+  celebTimers.forEach(clearTimeout); celebTimers = [];
+  st.T = 0; st.stage = 0; st.heroPush = 0; nextEvent = 0; dodges = 0;
+  if (S) S.reset();
+}
+
+/* gentle piano-like music, generated live */
+let ac = null, master = null, muted = false;
+function startMusic() {
+  const AC = window.AudioContext || window.webkitAudioContext;
+  if (!AC) return;
+  try {
+    ac = new AC();
+    master = ac.createGain(); master.gain.value = 0;
+    const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = 2600;
+    const dly = ac.createDelay(1); dly.delayTime.value = 0.38;
+    const fb = ac.createGain(); fb.gain.value = 0.36;
+    const wet = ac.createGain(); wet.gain.value = 0.32;
+    master.connect(lp); lp.connect(ac.destination);
+    lp.connect(dly); dly.connect(fb); fb.connect(dly); dly.connect(wet); wet.connect(ac.destination);
+    master.gain.linearRampToValueAtTime(0.5, ac.currentTime + 3);
+  } catch (e) { ac = null; return; }
+  const chords = [[48, [60, 64, 67, 71]], [45, [57, 60, 64, 67]], [41, [57, 60, 64, 69]], [43, [55, 59, 62, 67]]];
+  const pattern = [0, 1, 2, 3, 2, 1, 3, 2], eighth = 60 / 70 / 2;
+  let step = 0, nextT = ac.currentTime + 0.2;
+  const hz = m => 440 * Math.pow(2, (m - 69) / 12);
+  function note(m, t, vel, dur) {
+    const g = ac.createGain(); g.gain.setValueAtTime(0.0001, t);
+    g.gain.exponentialRampToValueAtTime(vel, t + 0.012); g.gain.exponentialRampToValueAtTime(0.0008, t + dur);
+    const o1 = ac.createOscillator(); o1.type = 'triangle'; o1.frequency.value = hz(m);
+    const o2 = ac.createOscillator(); o2.type = 'sine'; o2.frequency.value = hz(m + 12);
+    const g2 = ac.createGain(); g2.gain.value = 0.25;
+    o1.connect(g); o2.connect(g2); g2.connect(g); g.connect(master);
+    o1.start(t); o2.start(t); o1.stop(t + dur + 0.05); o2.stop(t + dur + 0.05);
+  }
+  setInterval(function () {
+    if (!ac) return;
+    if (nextT < ac.currentTime - 0.5) nextT = ac.currentTime + 0.1;
+    while (nextT < ac.currentTime + 0.4) {
+      const bar = Math.floor(step / 8) % chords.length, ch = chords[bar], pos = step % 8;
+      if (pos === 0) note(ch[0], nextT, 0.22, 3.2);
+      note(ch[1][pattern[pos]], nextT, 0.1 + (pos === 0 ? 0.03 : 0), 1.8);
+      nextT += eighth; step++;
+    }
+  }, 100);
+}
+$('open').addEventListener('click', function () {
+  $('intro').classList.add('gone');
+  setTimeout(function () { $('intro').style.display = 'none'; }, 1200);
+  startMusic();
+  if (ac && ac.state === 'suspended') ac.resume();
+  st.playing = true; st.T = 0; nextEvent = 0;
+});
+
+/* main loop */
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(0.05, (now - last) / 1000); last = now;
+  st.time += dt;
+  if (st.playing) { st.T += dt; fireEvents(); }
+  if (S) S.update(dt);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+})();
+</script>
+
+</body></html>
